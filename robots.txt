@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://infernalwaspforceps.github.io/7-days-to-die-mod-manager/sitemap.xml

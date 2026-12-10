@@ -1,0 +1,16 @@
+7-days-to-die
+7-days-to-die-windows
+7-days-to-die-offline
+7-days-to-die-tool
+7-days-windows
+7-days-offline
+7-days-tool
+mod-manager
+modlets
+modding
+load-order
+7-days-to-die-save-editor
+7-days-to-die-config-editor
+7-days-to-die-profile-manager
+7-days-to-die-mod-manager
+7-days-to-die-mod-manager-windows
